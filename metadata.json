@@ -1,0 +1,6 @@
+{
+  "name": "Perfecto",
+  "description": "A premium, modern, all-in-one fintech super app for global money transfer, UPI payments, recharges, and rewards.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
